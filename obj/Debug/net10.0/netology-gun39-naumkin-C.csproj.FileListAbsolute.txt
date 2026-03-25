@@ -1,0 +1,15 @@
+C:\Users\andre\Desktop\Reps\netology-gun39-naumkin-C\bin\Debug\net10.0\netology-gun39-naumkin-C.exe
+C:\Users\andre\Desktop\Reps\netology-gun39-naumkin-C\bin\Debug\net10.0\netology-gun39-naumkin-C.deps.json
+C:\Users\andre\Desktop\Reps\netology-gun39-naumkin-C\bin\Debug\net10.0\netology-gun39-naumkin-C.runtimeconfig.json
+C:\Users\andre\Desktop\Reps\netology-gun39-naumkin-C\bin\Debug\net10.0\netology-gun39-naumkin-C.dll
+C:\Users\andre\Desktop\Reps\netology-gun39-naumkin-C\bin\Debug\net10.0\netology-gun39-naumkin-C.pdb
+C:\Users\andre\Desktop\Reps\netology-gun39-naumkin-C\obj\Debug\net10.0\netology-gun39-naumkin-C.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\andre\Desktop\Reps\netology-gun39-naumkin-C\obj\Debug\net10.0\netology-gun39-naumkin-C.AssemblyInfoInputs.cache
+C:\Users\andre\Desktop\Reps\netology-gun39-naumkin-C\obj\Debug\net10.0\netology-gun39-naumkin-C.AssemblyInfo.cs
+C:\Users\andre\Desktop\Reps\netology-gun39-naumkin-C\obj\Debug\net10.0\netology-gun39-naumkin-C.csproj.CoreCompileInputs.cache
+C:\Users\andre\Desktop\Reps\netology-gun39-naumkin-C\obj\Debug\net10.0\netology-gun39-naumkin-C.sourcelink.json
+C:\Users\andre\Desktop\Reps\netology-gun39-naumkin-C\obj\Debug\net10.0\netology-gun39-naumkin-C.dll
+C:\Users\andre\Desktop\Reps\netology-gun39-naumkin-C\obj\Debug\net10.0\refint\netology-gun39-naumkin-C.dll
+C:\Users\andre\Desktop\Reps\netology-gun39-naumkin-C\obj\Debug\net10.0\netology-gun39-naumkin-C.pdb
+C:\Users\andre\Desktop\Reps\netology-gun39-naumkin-C\obj\Debug\net10.0\netology-gun39-naumkin-C.genruntimeconfig.cache
+C:\Users\andre\Desktop\Reps\netology-gun39-naumkin-C\obj\Debug\net10.0\ref\netology-gun39-naumkin-C.dll
