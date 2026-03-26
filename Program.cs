@@ -15,10 +15,9 @@ int[] array = { 1, 2, 3, 4, 5 };
 int[] array1 = { 7, 8, 9, 10, 11, 12, 13 };
 Array.Copy(array, array1, 3);
 //проверка копирования
-Console.WriteLine("Test copy");
-foreach (var n in array1)
-    Console.WriteLine(n);
+//foreach (var n in array1)
+//    Console.WriteLine(n);
 
 Array.Resize(ref array, 10);
 //Проверка нового размера массива
-Console.WriteLine("Test new array lengyt, new = " + array.Length);
+//Console.WriteLine(array.Length);
