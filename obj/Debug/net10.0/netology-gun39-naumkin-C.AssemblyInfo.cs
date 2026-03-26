@@ -14,7 +14,7 @@ using System.Reflection;
 [assembly: System.Reflection.AssemblyCompanyAttribute("netology-gun39-naumkin-C")]
 [assembly: System.Reflection.AssemblyConfigurationAttribute("Debug")]
 [assembly: System.Reflection.AssemblyFileVersionAttribute("1.0.0.0")]
-[assembly: System.Reflection.AssemblyInformationalVersionAttribute("1.0.0+50010fcab97d4abb082fb5a4361f91ccb26acb86")]
+[assembly: System.Reflection.AssemblyInformationalVersionAttribute("1.0.0+db1619cc7cf1c58fb38a4f63c160d0d9d65221b3")]
 [assembly: System.Reflection.AssemblyProductAttribute("netology-gun39-naumkin-C")]
 [assembly: System.Reflection.AssemblyTitleAttribute("netology-gun39-naumkin-C")]
 [assembly: System.Reflection.AssemblyVersionAttribute("1.0.0.0")]
