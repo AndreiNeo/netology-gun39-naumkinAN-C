@@ -1,23 +1,62 @@
 ﻿
 
+// Task 1
 
+int[] fibonacciArray = new int[10];
 
-//Массивы по заданию 1-4
+for (int i = 0; i < fibonacciArray.Length; i++)
+{
+    if (i < 2)
+    {
+        fibonacciArray[i + 1]++;
+    }
+    else
+    {
+        fibonacciArray[i] = fibonacciArray[i - 2] + fibonacciArray[i - 1];
+    }
 
-int[] fibonacciArray = new int [8] { 0, 1, 1, 2, 3, 5, 8, 13 };
-string[] arrayОfMonths = new string[12] {"January", "February", "March", "April", "May", "June", "July", "August", "September", "October", "November", "December" };
-int[,] twoDimensionalArray = new int[3,3] { { 2, 3, 4 }, { 4, 9, 16 }, { 8, 27, 64 } };
-double[][] jaggedArray = new double[3][] { new double[] { 1, 2, 3, 4, 5 }, new double[] { Math.PI, Math.E }, new double[] { Math.Log(1), Math.Log(10), Math.Log(100), Math.Log(1000) } };
+    Console.WriteLine(fibonacciArray[i]);
+}
 
-//Массивы по заданию 5-6
+//Task 2
 
-int[] array = { 1, 2, 3, 4, 5 };
-int[] array1 = { 7, 8, 9, 10, 11, 12, 13 };
-Array.Copy(array, array1, 3);
-//проверка копирования
-//foreach (var n in array1)
-//    Console.WriteLine(n);
+int[] array = new int[20];
 
-Array.Resize(ref array, 10);
-//Проверка нового размера массива
-//Console.WriteLine(array.Length);
+for (int i = 0; i < array.Length; i++)
+{
+    array[i]++;
+    array[i] = array[i] + i;
+    if (array[i] % 2 == 0)
+    {
+        Console.WriteLine(array[i]);
+    }
+}
+
+//Task 3
+
+int[][] array2 = new int[5][] { new int[10], new int[10], new int[10], new int[10], new int[10] };
+
+for (int i = 0; i < array2.Length; i++)
+{
+    for (int j = 0; j < array2[i].Length; j++)
+    {
+        array2[i][j] = (i + 1) * (j + 1);
+        Console.WriteLine(" " + (i + 1) + " * " + (j + 1) + " = " + array2[i][j]);
+    }
+
+}
+
+//Task 4
+
+string password = "qwerty";
+string input;
+
+do
+{
+    Console.WriteLine("Enter password");
+    input = Console.ReadLine();
+}
+while (password != input);
+{
+    Console.WriteLine("Acces");
+}
